@@ -3,7 +3,7 @@
   "version": "0.19.2",
   "description": "Use Chai to assert that HTTP responses satisfy an OpenAPI spec",
   "type": "module",
-  "main": "./dist/index.js",
+  "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
   "exports": {
@@ -13,8 +13,8 @@
         "default": "./dist/index.mjs"
       },
       "require": {
-        "types": "./dist/index.d.ts",
-        "default": "./dist/index.js"
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
       }
     }
   },
@@ -23,11 +23,10 @@
     "clean:openapi-validator": "cd ../openapi-validator && yarn clean",
     "build:openapi-validator": "cd ../openapi-validator && yarn build",
     "build:common-test-resources": "cd ../common-test-resources && yarn build",
-    "build:dts": "tsc -p tsconfig.json",
     "format": "prettier --write ../../ --ignore-path ../../.prettierignore",
     "lint": "yarn build:openapi-validator && yarn build:common-test-resources && tsc --noEmit --project tsconfig.eslint.json && eslint .",
     "lint:fix": "yarn lint --fix",
-    "build": "yarn build:openapi-validator && yarn build:dts && tsup",
+    "build": "yarn build:openapi-validator && tsup",
     "test": "yarn build:openapi-validator && yarn build:common-test-resources && node --import tsx $(yarn bin mocha) --extension ts --recursive",
     "test:watch": "yarn test --watch",
     "test:coverage": "yarn clean && yarn clean:openapi-validator && yarn build && yarn build:openapi-validator && yarn build:common-test-resources && nyc yarn test && nyc report --reporter=lcov && nyc check-coverage",
@@ -66,7 +65,6 @@
   ],
   "devDependencies": {
     "@ehuelsmann/common-test-resources": "^0.19.2",
-    "@types/chai": "^5.2.3",
     "@types/mocha": "^10.0.10",
     "@types/supertest": "^7.2.1",
     "axios": "^1.21.1",
@@ -86,6 +84,7 @@
     "tsup": "^9.0.0"
   },
   "dependencies": {
-    "@ehuelsmann/openapi-validator": "^0.19.2"
+    "@ehuelsmann/openapi-validator": "^0.19.2",
+    "@types/chai": "^5.2.3"
   }
 }
