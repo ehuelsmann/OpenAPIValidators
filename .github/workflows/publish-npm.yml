@@ -24,7 +24,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v7
         with:
-          node-version: '20'
+          node-version: '24'
           registry-url: 'https://registry.npmjs.org'
 
       - name: Enable Corepack
@@ -58,17 +58,11 @@ jobs:
       - name: Publish @${{ github.repository_owner }}/openapi-validator
         working-directory: packages/openapi-validator
         run: npm publish --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       - name: Publish @${{ github.repository_owner }}/jest-openapi
         working-directory: packages/jest-openapi
         run: npm publish --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       - name: Publish @${{ github.repository_owner }}/chai-openapi-response-validator
         working-directory: packages/chai-openapi-response-validator
         run: npm publish --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
