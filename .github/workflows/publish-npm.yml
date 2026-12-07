@@ -58,17 +58,11 @@ jobs:
       - name: Publish @${{ github.repository_owner }}/openapi-validator
         working-directory: packages/openapi-validator
         run: npm publish --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       - name: Publish @${{ github.repository_owner }}/jest-openapi
         working-directory: packages/jest-openapi
         run: npm publish --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       - name: Publish @${{ github.repository_owner }}/chai-openapi-response-validator
         working-directory: packages/chai-openapi-response-validator
         run: npm publish --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
