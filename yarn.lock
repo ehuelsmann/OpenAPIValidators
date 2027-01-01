@@ -462,7 +462,7 @@ __metadata:
     "@types/supertest": "npm:^7.2.1"
     axios: "npm:^1.23.0"
     eslint: "npm:^10.17.0"
-    eslint-plugin-jest: "npm:^29.18.3"
+    eslint-plugin-jest: "npm:^29.18.15"
     express: "npm:^5.3.0"
     fs-extra: "npm:^11.4.1"
     jest: "npm:^30.5.2"
@@ -3751,9 +3751,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jest@npm:^29.18.3":
-  version: 29.18.3
-  resolution: "eslint-plugin-jest@npm:29.18.3"
+"eslint-plugin-jest@npm:^29.18.15":
+  version: 29.18.15
+  resolution: "eslint-plugin-jest@npm:29.18.15"
   dependencies:
     "@typescript-eslint/utils": "npm:^8.0.0"
   peerDependencies:
@@ -3768,7 +3768,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10c0/dc5a921721782b126caa66fe4c783949830cf2f2c15859125bf14248fecd679f2698395cbb6e08f63990f2619cb7aa16ff28cd993b53dfc96b1f98a3239fbc22
+  checksum: 10c0/0555f1c35e1ed13463a6ea4df402e9add3f88103400b213237206b0dfd51bc0eaf80df010d378a24699f10d00ee0f2d6b0758d3e68efdf65cdb96fbf6e5d8964
   languageName: node
   linkType: hard
 
@@ -6368,7 +6368,7 @@ __metadata:
     eslint-config-prettier: "npm:^10.2.0"
     eslint-plugin-chai-friendly: "npm:^1.2.1"
     eslint-plugin-import: "npm:^2.32.0"
-    eslint-plugin-jest: "npm:^29.18.3"
+    eslint-plugin-jest: "npm:^29.18.15"
     eslint-plugin-mocha: "npm:^12.0.2"
     express: "npm:^5.3.0"
     globals: "npm:^17.15.1"
